@@ -1,0 +1,12 @@
+# Sample Document 2: Verbatim Plagiarized Document
+# Demonstrates severe / verbatim content copying
+
+In academic literature, student submissions frequently mirror published research without proper attribution.
+
+The most intuitive approach is the naive string matching algorithm, which systematically slides the pattern across every possible alignment in the text. While conceptually straightforward, the naive method exhibits an undesirable worst-case time complexity of O((n - m + 1) * m). This performance degradation occurs when extensive prefix matches fail on the final character, forcing redundant comparisons across repeatedly examined text positions.
+
+To overcome the inefficiencies of brute-force scanning, computer scientists developed sophisticated paradigms that leverage mathematical properties of strings. The Rabin-Karp algorithm introduces probabilistic hashing using a rolling hash function. By treating character sequences as numbers in a radix system, Rabin-Karp computes window hashes in constant time O(1). Consequently, the expected time complexity drops to linear O(n + m), although hash collisions can theoretically precipitate worst-case quadratic behavior.
+
+In contrast, the Knuth-Morris-Pratt (KMP) algorithm provides deterministic linear time complexity of O(n + m) under all circumstances. KMP achieves this guarantee by precomputing a Longest Prefix Suffix (LPS) array from the pattern. When a character mismatch occurs during text inspection, the LPS table determines the exact shift distance required without ever backtracking the text pointer.
+
+In conclusion, academic integrity requires sophisticated automated detection mechanisms.

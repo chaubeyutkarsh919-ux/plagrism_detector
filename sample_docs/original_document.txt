@@ -1,0 +1,12 @@
+# Sample Document 1: Original Foundation Text
+# Topic: Algorithmic Foundations and String Matching Paradigms
+
+Algorithm design is a foundational pillar of computer science that enables the systematic resolution of computational problems. Within algorithmic theory, exact string matching represents one of the most extensively studied challenges. Given a text string of length n and a pattern string of length m, the goal is to locate all occurrences of the pattern within the text.
+
+The most intuitive approach is the naive string matching algorithm, which systematically slides the pattern across every possible alignment in the text. While conceptually straightforward, the naive method exhibits an undesirable worst-case time complexity of O((n - m + 1) * m). This performance degradation occurs when extensive prefix matches fail on the final character, forcing redundant comparisons across repeatedly examined text positions.
+
+To overcome the inefficiencies of brute-force scanning, computer scientists developed sophisticated paradigms that leverage mathematical properties of strings. The Rabin-Karp algorithm introduces probabilistic hashing using a rolling hash function. By treating character sequences as numbers in a radix system, Rabin-Karp computes window hashes in constant time O(1). Consequently, the expected time complexity drops to linear O(n + m), although hash collisions can theoretically precipitate worst-case quadratic behavior.
+
+In contrast, the Knuth-Morris-Pratt (KMP) algorithm provides deterministic linear time complexity of O(n + m) under all circumstances. KMP achieves this guarantee by precomputing a Longest Prefix Suffix (LPS) array from the pattern. When a character mismatch occurs during text inspection, the LPS table determines the exact shift distance required without ever backtracking the text pointer. As a consequence, each character of the text is evaluated at most twice, delivering optimal asymptotic performance.
+
+These string matching paradigms form the technological backbone of modern plagiarism detection systems, bioinformatic sequence analysis, search engines, and network intrusion detection architectures.

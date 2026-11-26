@@ -1,0 +1,542 @@
+[
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 1000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.07432498969137669,
+    "comparisons": 1052,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 1000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.16472500283271074,
+    "comparisons": 1001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 1000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.06749201565980911,
+    "comparisons": 1000,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 5000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.37945001386106014,
+    "comparisons": 5278,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 5000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.7734167855232954,
+    "comparisons": 5001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 5000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.3138832515105605,
+    "comparisons": 5000,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 10000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.7143588038161397,
+    "comparisons": 10633,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 10000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 1.5185915865004063,
+    "comparisons": 10001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 10000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 0.6217912537977099,
+    "comparisons": 10000,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 25000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 1.809191983193159,
+    "comparisons": 27162,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 25000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 3.7748667877167463,
+    "comparisons": 25001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 25000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 1.5579415718093514,
+    "comparisons": 25003,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 3.6475165747106075,
+    "comparisons": 55113,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 8.245841809548438,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 3.1649916199967265,
+    "comparisons": 50000,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 100000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 7.301125046797097,
+    "comparisons": 108998,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 100000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 15.146058215759695,
+    "comparisons": 100001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 100000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 6.2147581949830055,
+    "comparisons": 100000,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 200000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 15.229725372046232,
+    "comparisons": 232641,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 200000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 30.257799779064953,
+    "comparisons": 200001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 200000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_doc_size",
+    "execution_time_ms": 12.738116830587387,
+    "comparisons": 200498,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 5,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.8254085928201675,
+    "comparisons": 56643,
+    "matches_found": 150
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 5,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.64844159130007,
+    "comparisons": 50746,
+    "matches_found": 150
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 5,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.1674916157498956,
+    "comparisons": 50000,
+    "matches_found": 150
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 10,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.7453248165547848,
+    "comparisons": 57257,
+    "matches_found": 8
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 10,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.568549993447959,
+    "comparisons": 50071,
+    "matches_found": 8
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 10,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.164558205753565,
+    "comparisons": 50123,
+    "matches_found": 8
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.7550583947449923,
+    "comparisons": 57288,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.565825176425278,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 25,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.1769416062161326,
+    "comparisons": 50127,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 50,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.7503084167838097,
+    "comparisons": 57286,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 50,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 5.982941389083862,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 50,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.17381639033556,
+    "comparisons": 50127,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 100,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.7579752039164305,
+    "comparisons": 57279,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 100,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.644258392974734,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 100,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.1697913771495223,
+    "comparisons": 50127,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 250,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.749683382920921,
+    "comparisons": 57256,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 250,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.551358616910875,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 250,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.1815083930268884,
+    "comparisons": 50127,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 500,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 4.009050014428794,
+    "comparisons": 57218,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 500,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.556791813112795,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 500,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.18403341807425,
+    "comparisons": 50126,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 50000,
+    "pattern_length_m": 1000,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.983258199878037,
+    "comparisons": 57158,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 50000,
+    "pattern_length_m": 1000,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 7.5597664108499885,
+    "comparisons": 50001,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 50000,
+    "pattern_length_m": 1000,
+    "scenario": "natural_varying_pattern_len",
+    "execution_time_ms": 3.2024168176576495,
+    "comparisons": 50124,
+    "matches_found": 1
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 5000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 13.12251400668174,
+    "comparisons": 490100,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 5000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 0.7151946580658356,
+    "comparisons": 4901,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 5000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 0.3674720258762439,
+    "comparisons": 5000,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 10000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 26.57513867598027,
+    "comparisons": 990100,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 10000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 1.4370693437134225,
+    "comparisons": 9901,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 10000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 0.7150696668153008,
+    "comparisons": 10000,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 20000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 53.159013972617686,
+    "comparisons": 1990100,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 20000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 2.882999717257917,
+    "comparisons": 19901,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 20000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 1.424625360717376,
+    "comparisons": 20000,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 40000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 106.73641665683438,
+    "comparisons": 3990100,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 40000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 5.760402341062824,
+    "comparisons": 39901,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 40000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 2.86363895672063,
+    "comparisons": 40000,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Na\u00efve String Matching",
+    "doc_size_n": 80000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 214.82280568064502,
+    "comparisons": 7990100,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Rabin-Karp Algorithm",
+    "doc_size_n": 80000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 11.573514008584121,
+    "comparisons": 79901,
+    "matches_found": 0
+  },
+  {
+    "algorithm": "Knuth-Morris-Pratt (KMP)",
+    "doc_size_n": 80000,
+    "pattern_length_m": 100,
+    "scenario": "adversarial_worst_case",
+    "execution_time_ms": 5.678500320451955,
+    "comparisons": 80000,
+    "matches_found": 0
+  }
+]

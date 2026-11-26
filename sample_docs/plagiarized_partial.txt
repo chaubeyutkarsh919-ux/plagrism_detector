@@ -1,0 +1,8 @@
+# Sample Document 3: Partially Plagiarized Document
+# Demonstrates moderate plagiarism mixed with independent composition
+
+This paper investigates automated similarity detection across scholarly texts.
+
+Modern computer applications require efficient pattern searching capabilities. In contrast, the Knuth-Morris-Pratt (KMP) algorithm provides deterministic linear time complexity of O(n + m) under all circumstances. KMP achieves this guarantee by precomputing a Longest Prefix Suffix (LPS) array from the pattern. When a character mismatch occurs during text inspection, the LPS table determines the exact shift distance required without ever backtracking the text pointer.
+
+Furthermore, we conducted an empirical survey of natural language processing toolkits. The experiments demonstrate that hybrid tokenization enhances detection sensitivity while suppressing false positive alarms. Our findings underscore the necessity of combining semantic embeddings with classical combinatorial pattern matchers.

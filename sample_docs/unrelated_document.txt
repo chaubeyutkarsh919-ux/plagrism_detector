@@ -1,0 +1,8 @@
+# Sample Document 4: Completely Unrelated Document
+# Topic: Marine Biology and Coral Reef Ecosystems
+
+Coral reefs represent some of the most biodiverse marine ecosystems on planet Earth. Located predominantly within shallow tropical oceans, these complex biogenic structures are constructed primarily by hermatypic scleractinian corals. These organisms secrete calcium carbonate skeletons that accumulate over geological epochs to form expansive barrier reefs and atolls.
+
+Symbiotic dinoflagellates, commonly designated as zooxanthellae, reside within the gastrodermal tissues of coral polyps. Through photosynthetic metabolism, zooxanthellae synthesize glucose, glycerol, and amino acids, translocating up to ninety percent of their organic carbon production directly to the host coral. In reciprocal fashion, the coral polyp furnishes inorganic nitrogenous waste products and carbon dioxide necessary for photosynthetic activity.
+
+Anthropogenic climate change poses existential threats to these fragile marine habitats. Elevated sea surface temperatures disrupt the delicate physiological equilibrium between corals and their algal symbionts, triggering widespread coral bleaching episodes. Prolonged thermal stress induces widespread mortality, disrupting pelagic food webs and undermining coastal fisheries worldwide.
